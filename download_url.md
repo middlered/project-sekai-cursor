@@ -1,0 +1,33 @@
+| Unit / Character | Animated | Static |
+| :--- | :--- | :--- |
+| Virtual Singer | [link](https://colorfulstage.com/upload_images/media/Download/ani%20file-animation-VirtualSinger.zip) | [link](https://colorfulstage.com/upload_images/media/Download/cur%20file-static-VirtualSinger.zip) |
+| Kagamine Rin | [link](https://colorfulstage.com/upload_images/media/Download/Rin%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Rin%20Static%20Cursor.zip) |
+| Kagamine Len | [link](https://colorfulstage.com/upload_images/media/Download/Len%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Len%20Static%20Cursor.zip) |
+| Megurine Luka | [link](https://colorfulstage.com/upload_images/media/Download/Luka%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Luka%20Static%20Cursor.zip) |
+| MEIKO | [link](https://colorfulstage.com/upload_images/media/Download/MEIKO%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/MEIKO%20Static%20Cursor.zip) |
+| KAITO | [link](https://colorfulstage.com/upload_images/media/Download/KAITO%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/KAITO%20Static%20Cursor.zip) |
+| Ichika Hoshino | [link](https://colorfulstage.com/upload_images/media/Download/Ichika%20Cursor%20animation.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Ichika%20Cursor%20static.zip) |
+| Saki Tenma | [link](https://colorfulstage.com/upload_images/media/Download/Saki%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Saki%20Static%20Cursor.zip) |
+| Honami Mochizuki | [link](https://colorfulstage.com/upload_images/media/Download/Honami%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Honami%20Static%20Cursor.zip) |
+| Shiho Hinomori | [link](https://colorfulstage.com/upload_images/media/Download/Shiho%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Shiho%20Static%20Cursor.zip) |
+| Minori Hanasato | [link](https://colorfulstage.com/upload_images/media/Download/Minori%20Cursor%20animation.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Minori%20Cursor%20static.zip) |
+| Haruka Kiritani | [link](https://colorfulstage.com/upload_images/media/Download/Haruka%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Haruka%20Static%20Cursor.zip) |
+| Airi Momoi | [link](https://colorfulstage.com/upload_images/media/Download/Airi%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Airi%20Static%20Cursor.zip) |
+| Shizuku Hinomori | [link](https://colorfulstage.com/upload_images/media/Download/Shizuku%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Shizuku%20Static%20Cursor.zip) |
+| Kohane Azusawa | [link](https://colorfulstage.com/upload_images/media/Download/Kohane%20Cursor%20animation.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Kohane%20Cursor%20static.zip) |
+| An Shiraishi | [link](https://colorfulstage.com/upload_images/media/Download/An%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/An%20Static%20Cursor.zip) |
+| Akito Shinonome | [link](https://colorfulstage.com/upload_images/media/Download/Akito%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Akito%20Static%20Cursor.zip) |
+| Toya Aoyagi | [link](https://colorfulstage.com/upload_images/media/Download/Toya%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Toya%20Static%20Cursor.zip) |
+| Tsukasa Tenma | [link](https://colorfulstage.com/upload_images/media/Download/Tsukasa%20Cursor%20animation.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Tsukasa%20Cursor%20static.zip) |
+| Emu Otori | [link](https://colorfulstage.com/upload_images/media/Download/Emu%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Emu%20Static%20Cursor.zip) |
+| Nene Kusanagi | [link](https://colorfulstage.com/upload_images/media/Download/Nene%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Nene%20Static%20Cursor.zip) |
+| Rui Kamishiro | [link](https://colorfulstage.com/upload_images/media/Download/Rui%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Rui%20Static%20Cursor.zip) |
+| Kanade Yoisaki | [link](https://colorfulstage.com/upload_images/media/Download/Kanade%20Cursor%20animation.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Kanade%20Cursor%20static.zip) |
+| Mafuyu Asahina | [link](https://colorfulstage.com/upload_images/media/Download/Mafuyu%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Mafuyu%20Static%20Cursor.zip) |
+| Ena Shinonome | [link](https://colorfulstage.com/upload_images/media/Download/Ena%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Ena%20Static%20Cursor.zip) |
+| Mizuki Akiyama | [link](https://colorfulstage.com/upload_images/media/Download/Mizuki%20Animated%20Cursor.zip) | [link](https://colorfulstage.com/upload_images/media/Download/Mizuki%20Static%20Cursor.zip) |
+| Leo/need (Miku) | [link](https://colorfulstage.com/upload_images/media/Download/ani%20file-animation-leoneed.zip) | [link](https://colorfulstage.com/upload_images/media/Download/cur%20file-static-leoneed.zip) |
+| MMJ (Miku) | [link](https://colorfulstage.com/upload_images/media/Download/ani%20file-animation-MMJ.zip) | [link](https://colorfulstage.com/upload_images/media/Download/cur%20file-static-MMJ.zip) |
+| VBS (Miku) | [link](https://colorfulstage.com/upload_images/media/Download/ani%20file-animation-VBS.zip) | [link](https://colorfulstage.com/upload_images/media/Download/cur%20file-static-VBS.zip) |
+| WxS (Miku) | [link](https://colorfulstage.com/upload_images/media/Download/ani%20file-animation%20WxS.zip) | [link](https://colorfulstage.com/upload_images/media/Download/cur%20file-static-WxS.zip) |
+| N25 (Miku) | [link](https://colorfulstage.com/upload_images/media/Download/ani%20file-animation-N25.zip) | [link](https://colorfulstage.com/upload_images/media/Download/cur%20file-static-N25.zip) |
